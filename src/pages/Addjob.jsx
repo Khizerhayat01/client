@@ -3,7 +3,7 @@ import customFetch from "../utilities/fetchData"
 import { Form, redirect, useNavigation, useOutlet, useOutletContext } from "react-router-dom"
 import FLowRow from "../component/FLow-row"
 import Wrapper from "../wrappers/DashboardForm"
-import {JOBSTATUS} from '../../../utilities/utilit'
+import { JOBSTATUS } from '../utilities/utilit'
 import { deleteAction } from "../component/deleteJob"
 
 

@@ -3,7 +3,7 @@ import { Form, useSubmit } from 'react-router-dom'
 import { useAllJobsContext } from '../pages/Alljobs'
 import FLowRow from './FLow-row'
 import Wrapper from '../wrappers/DashboardForm'
-import { JOBSTATUS, JOBTYPE, JOB_SORT_FIRST } from '../../../utilities/utilit'
+import { JOBSTATUS, JOBTYPE, JOB_SORT_FIRST } from '../utilities/utilit'
 
 // ============================================================================
 // UTILITIES

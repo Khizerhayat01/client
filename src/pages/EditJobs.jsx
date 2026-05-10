@@ -2,7 +2,7 @@ import React from 'react'
 import customFetch from '../utilities/fetchData'
 import { toast } from 'react-toastify'
 import { Form, redirect, useLoaderData, useNavigate, useParams } from 'react-router-dom'
-import { JOBSTATUS } from '../../../utilities/utilit'
+import { JOBSTATUS } from '../utilities/utilit'
 import Wrapper from '../wrappers/DashboardForm'
 import FLowRow from '../component/FLow-row'
 
